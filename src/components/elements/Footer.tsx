@@ -1,5 +1,5 @@
 import { Container } from "../shared/container";
-import  logo from "../../assets/image.svg";
+import  logo from "/assets/image.svg";
 import { navItems } from "./Navbar";
 import { NavItem } from "../shared/Navitem";
 
